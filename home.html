@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-body">
+
+  <div class="home-overlay">
+    <div class="home-container">
+      <h1>CampusHub</h1>
+      <p>Smart Event Management System</p>
+
+      <div class="home-buttons">
+        <button onclick="goToLogin()">Login</button>
+        <button onclick="goToEvents()">Explore Events</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ IMPORTANT SCRIPT -->
+   
+  <script>
+    function goToLogin() {
+      window.location.href = "index.html";
+    }
+
+    function goToEvents() {
+      window.location.href = "events.html";
+    }
+  </script>
+
+</body>
+</html>

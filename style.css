@@ -1,0 +1,258 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ===== HOME PAGE ===== */
+
+.home-body {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 25, 47, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-container {
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 60px;
+}
+
+.home-container p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.home-buttons button {
+  padding: 12px 25px;
+  margin: 10px;
+  background: #facc15;
+  color: black;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.home-buttons button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== LOGIN PAGE ===== */
+
+.login-body {
+  height: 100vh;
+  background: linear-gradient(135deg, #0a192f, #112240);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: #1f2a44;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.login-container h1 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Toggle */
+.toggle {
+  display: flex;
+  background: #2c3a5a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.toggle button.active {
+  background: #facc15;
+  color: black;
+}
+
+/* Inputs */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background: #e5e7eb;
+  color: black;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #facc15, #f59e0b);
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+}
+
+.demo {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* ===== EVENTS PAGE ===== */
+
+.events-body {
+  background: #0a192f;
+  padding: 30px;
+}
+
+.events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.events-header h1 {
+  margin: 0;
+}
+
+.logout-btn {
+  background: #facc15;
+  padding: 10px 15px;
+}
+
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.event-card {
+  background: #1f2a44;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+.event-card h3 {
+  margin: 0 0 10px;
+}
+
+.event-card button {
+  background: #facc15;
+  padding: 8px 12px;
+  margin-top: 10px;
+}
+
+/* ===== ADMIN PAGE ===== */
+
+.admin-body {
+  background: linear-gradient(135deg, #0a192f, #112240);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.admin-container {
+  background: #1f2a44;
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+}
+
+.admin-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background: #e5e7eb;
+  color: black;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #facc15, #f59e0b);
+  margin-top: 10px;
+}
+
+.admin-events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.admin-event {
+  background: #2c3a5a;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.admin-event:hover {
+  transform: translateY(-5px);
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  margin-top: 5px;
+}
+
+/* ===== FIX CLICK ISSUE ===== */
+
+.home-overlay {
+  pointer-events: none;
+}
+
+.home-container {
+  pointer-events: auto;
+}
